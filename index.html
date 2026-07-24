@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crossword Proposal — Sample</title>
+<meta name="description" content="A print-ready newspaper-style crossword proposal sample.">
+<style>
+  :root{--ink:#111;--mut:#5a5a5a;--line:#d8d5cf;--bg:#faf8f4;--card:#fff}
+  @media (prefers-color-scheme:dark){
+    :root{--ink:#ece9e3;--mut:#a09b93;--line:#2f2d2a;--bg:#141311;--card:#1c1a18}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.6 Georgia,"Times New Roman",serif;padding:0 20px}
+  .wrap{max-width:860px;margin:0 auto;padding:56px 0 72px}
+  .kick{font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:11px;
+        letter-spacing:.3em;text-transform:uppercase;color:var(--mut)}
+  h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:14px 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--mut);font-style:italic;margin:0 0 30px}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}
+  @media(max-width:640px){.shots{grid-template-columns:1fr}}
+  figure{margin:0}
+  figure img{width:100%;height:auto;display:block;background:#fff;
+             border:1px solid var(--line);border-radius:3px}
+  figcaption{font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:11px;
+             letter-spacing:.16em;text-transform:uppercase;color:var(--mut);padding-top:9px}
+  ul{padding-left:20px}
+  li{margin-bottom:7px}
+  .dl{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+  .dl a{display:inline-block;padding:11px 18px;border:1px solid var(--ink);
+        border-radius:2px;color:var(--ink);text-decoration:none;
+        font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:13px;
+        letter-spacing:.04em}
+  .dl a:hover{background:var(--ink);color:var(--bg)}
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+         font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:12px;
+         color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kick">Sample · Not a real proposal</div>
+  <h1>A crossword that asks a question</h1>
+  <p class="sub">Newspaper-style, print-ready, built to be kept.</p>
+
+  <div class="shots">
+    <figure>
+      <img src="Crossword-Preview-Puzzle.png" alt="The puzzle page">
+      <figcaption>The puzzle</figcaption>
+    </figure>
+    <figure>
+      <img src="Crossword-Preview-AnswerKey.png" alt="The answer key page">
+      <figcaption>The answer key</figcaption>
+    </figure>
+  </div>
+
+  <hr>
+
+  <ul>
+    <li>11&nbsp;×&nbsp;11 grid with true 180° rotational symmetry — the detail that
+        makes a grid read as a real newspaper puzzle.</li>
+    <li>Every answer is a standard dictionary word or common proper noun. Nothing
+        invented to force the grid closed.</li>
+    <li>The message lives in three entries: <b>12-Across</b>, <b>33-Across</b>,
+        and the name at <b>25-Down</b>, clued as
+        <i>“The name this puzzle was written for.”</i></li>
+    <li>Grid, numbering and typesetting are generated from code, so symmetry and
+        numbering are exact and revisions take minutes.</li>
+  </ul>
+
+  <div class="dl">
+    <a href="Crossword-Proposal-Sample-8.5x11.pdf">Download PDF · 8.5 × 11</a>
+    <a href="Crossword-Proposal-Sample-11x17.pdf">Download PDF · 11 × 17</a>
+  </div>
+
+  <footer>
+    <span>Sample built by Giorgi Sibashvili</span>
+    <span><a href="https://codesmyth.dev">codesmyth.dev</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
